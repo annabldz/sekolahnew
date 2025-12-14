@@ -1,0 +1,233 @@
+ERROR - 2025-12-14 00:15:34 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-14 00:15:34 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-12-14 00:15:40 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-14 00:15:40 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-12-14 00:15:46 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-14 00:15:46 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-12-14 00:40:00 --> Undefined property: stdClass::$nama_kelas
+#0 I:\My Drive\sekolah\app\Controllers\Assistant.php(202): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 202)
+#1 I:\My Drive\sekolah\app\Controllers\Assistant.php(158): App\Controllers\Assistant->listKelasPaket()
+#2 I:\My Drive\sekolah\app\Controllers\Assistant.php(52): App\Controllers\Assistant->handlePaketSoal('inii')
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Assistant->chat()
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Assistant))
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#8 {main}
+ERROR - 2025-12-14 00:42:10 --> Unknown column 'nama_kelas' in 'where clause'
+CRITICAL - 2025-12-14 00:42:10 --> Call to a member function getRow() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Assistant.php(52): App\Controllers\Assistant->handlePaketSoal('rpl xii a')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Assistant->chat()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Assistant))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-14 01:09:59 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-14 01:09:59 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-12-14 01:10:22 --> Undefined property: App\Controllers\Absen\Absen::$db
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(2134): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 2134)
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->earlyWarningAbsensi()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-14 01:11:22 --> Table 'sekolah.absensi' doesn't exist
+CRITICAL - 2025-12-14 01:11:22 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Assistant->earlyWarningAbsensi()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Assistant))
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#5 {main}
+ERROR - 2025-12-14 01:12:09 --> Email: sendWithMail throwed mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set()
+ERROR - 2025-12-14 01:13:03 --> Email: sendWithMail throwed mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set()
+ ERROR - 2025-12-14 01:17:32 --> 220 smtp.gmail.com ESMTP d9443c01a7336-29ee9d38ad1sm86662175ad.29 - gsmtp
+<br /><pre>hello: 250-smtp.gmail.com at your service, [180.242.197.123]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+</pre><pre>starttls: 220 2.0.0 Ready to start TLS
+</pre><pre>hello: 250-smtp.gmail.com at your service, [180.242.197.123]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+</pre><pre>from: 250 2.1.0 OK d9443c01a7336-29ee9d38ad1sm86662175ad.29 - gsmtp
+</pre><pre>to: 250 2.1.5 OK d9443c01a7336-29ee9d38ad1sm86662175ad.29 - gsmtp
+</pre><pre>data: 354 Go ahead d9443c01a7336-29ee9d38ad1sm86662175ad.29 - gsmtp
+</pre><br /><pre>quit: </pre>The following SMTP error was encountered: <br />The following SMTP error was encountered: <br />Unable to send email using PHP SMTP. Your server might not be configured to send mail using this method.<br /><pre>Date: Sun, 14 Dec 2025 01:17:19 +0700
+From: &quot;Early Warning System&quot; &lt;yippiebluu@gmail.com&gt;
+Return-Path: &lt;yippiebluu@gmail.com&gt;
+To: sekarinaaespa@gmail.com
+Subject: =?UTF-8?Q?Early=20Warning=20Absensi=20Siswa?=
+Reply-To: &lt;yippiebluu@gmail.com&gt;
+User-Agent: CodeIgniter
+X-Sender: yippiebluu@gmail.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;693dadafd05109.96804539@gmail.com&gt;
+Mime-Version: 1.0
+
+</pre>
+ERROR - 2025-12-14 01:19:06 --> 220 smtp.gmail.com ESMTP d9443c01a7336-2a0ad49454csm10421765ad.10 - gsmtp
+<br /><pre>hello: 250-smtp.gmail.com at your service, [180.242.197.123]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+</pre><pre>starttls: 220 2.0.0 Ready to start TLS
+</pre><pre>hello: 250-smtp.gmail.com at your service, [180.242.197.123]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+</pre><pre>from: 250 2.1.0 OK d9443c01a7336-2a0ad49454csm10421765ad.10 - gsmtp
+</pre><pre>to: 250 2.1.5 OK d9443c01a7336-2a0ad49454csm10421765ad.10 - gsmtp
+</pre><pre>data: 354 Go ahead d9443c01a7336-2a0ad49454csm10421765ad.10 - gsmtp
+</pre><br /><pre>quit: </pre>The following SMTP error was encountered: <br />The following SMTP error was encountered: <br />Unable to send email using PHP SMTP. Your server might not be configured to send mail using this method.<br /><pre>Date: Sun, 14 Dec 2025 01:18:53 +0700
+From: &quot;Early Warning System&quot; &lt;yippiebluu@gmail.com&gt;
+Return-Path: &lt;yippiebluu@gmail.com&gt;
+To: sekarinaaespa@gmail.com
+Subject: =?UTF-8?Q?Early=20Warning=20Absensi=20Siswa?=
+Reply-To: &lt;yippiebluu@gmail.com&gt;
+User-Agent: CodeIgniter
+X-Sender: yippiebluu@gmail.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;693dae0e1ec562.05362355@gmail.com&gt;
+Mime-Version: 1.0
+
+</pre>
+ERROR - 2025-12-14 01:20:34 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-7f66e12698asm5056754b3a.22 - gsmtp
+<br /><pre>hello: 250-smtp.gmail.com at your service, [180.242.197.123]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+</pre><pre>starttls: 220 2.0.0 Ready to start TLS
+</pre><pre>hello: 250-smtp.gmail.com at your service, [180.242.197.123]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+</pre><pre>from: 250 2.1.0 OK d2e1a72fcca58-7f66e12698asm5056754b3a.22 - gsmtp
+</pre><pre>to: 250 2.1.5 OK d2e1a72fcca58-7f66e12698asm5056754b3a.22 - gsmtp
+</pre><pre>data: 354 Go ahead d2e1a72fcca58-7f66e12698asm5056754b3a.22 - gsmtp
+</pre><br /><pre>quit: </pre>The following SMTP error was encountered: <br />The following SMTP error was encountered: <br />Unable to send email using PHP SMTP. Your server might not be configured to send mail using this method.<br /><pre>Date: Sun, 14 Dec 2025 01:20:20 +0700
+From: &quot;Early Warning System&quot; &lt;yippiebluu@gmail.com&gt;
+Return-Path: &lt;yippiebluu@gmail.com&gt;
+To: sekarinaaespa@gmail.com
+Subject: =?UTF-8?Q?Early=20Warning=20Absensi=20Siswa?=
+Reply-To: &lt;yippiebluu@gmail.com&gt;
+User-Agent: CodeIgniter
+X-Sender: yippiebluu@gmail.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;693dae65197c06.93978494@gmail.com&gt;
+Mime-Version: 1.0
+
+</pre>
+CRITICAL - 2025-12-14 01:48:07 --> Undefined variable $anjas
+#0 I:\My Drive\sekolah\app\Views\absen\inputguru.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'I:\\My Drive\\sek...', 45)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/inputguru', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(378): view('absen/inputguru', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->inputguru()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-14 01:48:29 --> Undefined variable $anjas
+#0 I:\My Drive\sekolah\app\Views\absen\inputguru.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'I:\\My Drive\\sek...', 45)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/inputguru', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(378): view('absen/inputguru', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->inputguru()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+ERROR - 2025-12-14 01:48:59 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-14 01:48:59 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-12-14 02:11:50 --> Undefined variable $anjas
+#0 I:\My Drive\sekolah\app\Views\absen\inputguru.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'I:\\My Drive\\sek...', 45)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/inputguru', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(378): view('absen/inputguru', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->inputguru()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}

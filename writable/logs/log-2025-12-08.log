@@ -1,0 +1,693 @@
+ERROR - 2025-12-08 12:23:33 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-08 12:23:33 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-12-08 12:26:40 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-08 12:26:40 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-12-08 12:26:59 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-08 12:26:59 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-12-08 12:28:00 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-08 12:28:00 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-12-08 12:28:15 --> Class "App\Models\Absen\M_user" not found
+#0 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->aksi_login()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#5 {main}
+ERROR - 2025-12-08 12:32:28 --> Unknown column 'absensi_user.deleted_at' in 'where clause'
+CRITICAL - 2025-12-08 12:32:28 --> Call to a member function getFirstRow() on bool
+#0 I:\My Drive\sekolah\system\BaseModel.php(622): CodeIgniter\Model->doFirst()
+#1 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(73): CodeIgniter\BaseModel->first()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->aksi_login()
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#7 {main}
+ ERROR - 2025-12-08 12:33:37 --> Unknown column 'absensi_user.deleted_at' in 'where clause'
+CRITICAL - 2025-12-08 12:33:37 --> Call to a member function getFirstRow() on bool
+#0 I:\My Drive\sekolah\system\BaseModel.php(622): CodeIgniter\Model->doFirst()
+#1 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(73): CodeIgniter\BaseModel->first()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->aksi_login()
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#7 {main}
+CRITICAL - 2025-12-08 12:34:50 --> Undefined array key "email"
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'I:\\My Drive\\sek...', 90)
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->aksi_login()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 12:41:37 --> Table 'sekolah.absensi_setting' doesn't exist
+CRITICAL - 2025-12-08 12:41:37 --> Call to a member function getRow() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(114): App\Models\Absen\M_absen->settings()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->dashboard()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 13:12:05 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-08 13:12:05 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-12-08 13:46:27 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-08 13:46:27 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-12-08 13:46:37 --> Table 'sekolah.log' doesn't exist
+CRITICAL - 2025-12-08 13:46:37 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1757): App\Models\Absen\M_absen->activity()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->activity()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 13:48:17 --> Table 'sekolah.log' doesn't exist
+CRITICAL - 2025-12-08 13:48:17 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1757): App\Models\Absen\M_absen->activity()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->activity()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+CRITICAL - 2025-12-08 13:50:52 --> Undefined property: stdClass::$nik
+#0 I:\My Drive\sekolah\app\Views\absen\activity.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 42)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/activity', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1775): view('absen/activity', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->activity()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+ERROR - 2025-12-08 18:56:26 --> Error connecting to the database: No connection could be made because the target machine actively refused it
+CRITICAL - 2025-12-08 18:56:26 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+#0 I:\My Drive\sekolah\system\Database\BaseConnection.php(577): CodeIgniter\Database\BaseConnection->initialize()
+#1 I:\My Drive\sekolah\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 I:\My Drive\sekolah\system\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+#3 I:\My Drive\sekolah\system\BaseModel.php(622): CodeIgniter\Model->doFirst()
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(73): CodeIgniter\BaseModel->first()
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->aksi_login()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+ERROR - 2025-12-08 18:57:55 --> Table 'sekolah.data_absensi_user' doesn't exist
+CRITICAL - 2025-12-08 18:57:55 --> Call to a member function getFirstRow() on bool
+#0 I:\My Drive\sekolah\system\BaseModel.php(622): CodeIgniter\Model->doFirst()
+#1 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(73): CodeIgniter\BaseModel->first()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->aksi_login()
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#7 {main}
+ERROR - 2025-12-08 19:37:24 --> Table 'sekolah.data_absensi_user' doesn't exist
+CRITICAL - 2025-12-08 19:37:24 --> Call to a member function getFirstRow() on bool
+#0 I:\My Drive\sekolah\system\BaseModel.php(622): CodeIgniter\Model->doFirst()
+#1 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(73): CodeIgniter\BaseModel->first()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->aksi_login()
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#7 {main}
+CRITICAL - 2025-12-08 19:38:30 --> Undefined property: stdClass::$nik
+#0 I:\My Drive\sekolah\app\Views\absen\activity.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 42)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/activity', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1775): view('absen/activity', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->activity()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+ERROR - 2025-12-08 19:39:06 --> Unknown column 'absensi_user.kondisi' in 'where clause'
+CRITICAL - 2025-12-08 19:39:06 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(181): App\Models\Absen\M_absen->tampiluser('absensi_user', 'id_user')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->user()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+CRITICAL - 2025-12-08 19:44:23 --> Undefined property: stdClass::$email
+#0 I:\My Drive\sekolah\app\Views\absen\user.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 33)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/user', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(199): view('absen/user', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->user()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 19:45:46 --> Undefined property: stdClass::$email
+#0 I:\My Drive\sekolah\app\Views\absen\user.php(77): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 77)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/user', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(199): view('absen/user', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->user()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+ERROR - 2025-12-08 19:46:30 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-08 19:46:30 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-12-08 19:46:47 --> Table 'sekolah.guru' doesn't exist
+CRITICAL - 2025-12-08 19:46:47 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(232): App\Models\Absen\M_absen->guru()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->guru()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 19:47:22 --> Table 'sekolah.guru' doesn't exist
+CRITICAL - 2025-12-08 19:47:22 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(233): App\Models\Absen\M_deleteguru->getDeletedGuru()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->guru()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+CRITICAL - 2025-12-08 19:49:26 --> CodeIgniter\Database\BaseBuilder::getWhere(): Argument #2 ($limit) must be of type ?int, array given, called in I:\My Drive\sekolah\system\Model.php on line 728
+#0 I:\My Drive\sekolah\system\Model.php(728): CodeIgniter\Database\BaseBuilder->getWhere('absensi_user', Array)
+#1 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1507): CodeIgniter\Model->__call('getWhere', Array)
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->generateguru('2586354')
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#7 {main}
+ERROR - 2025-12-08 19:51:03 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-08 19:51:03 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-12-08 19:57:38 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-08 19:57:38 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-12-08 19:58:19 --> Undefined variable $anjas
+#0 I:\My Drive\sekolah\app\Views\absen\inputkelas.php(37): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'I:\\My Drive\\sek...', 37)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/inputkela...', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(789): view('absen/inputkela...', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->inputkelas()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+ERROR - 2025-12-08 19:59:01 --> Unknown column 'data_absensi_guru.kondisi' in 'where clause'
+CRITICAL - 2025-12-08 19:59:01 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1086): App\Models\Absen\M_absen->absenguru2('1', '1')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->absenguru()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 19:59:20 --> Unknown column 'data_absensi_guru.kondisi' in 'where clause'
+CRITICAL - 2025-12-08 19:59:20 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1086): App\Models\Absen\M_absen->absenguru2('1', '1')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->absenguru()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 19:59:55 --> Unknown column 'data_absensi_guru.kondisi' in 'where clause'
+CRITICAL - 2025-12-08 19:59:55 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1086): App\Models\Absen\M_absen->absenguru2('1', '1')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->absenguru()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 20:05:42 --> Unknown column 'data_absensi_guru.kondisi' in 'where clause'
+CRITICAL - 2025-12-08 20:05:42 --> SQL Error: Unknown column 'data_absensi_guru.kondisi' in 'where clause'
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1086): App\Models\Absen\M_absen->absenguru2('1', '1')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->absenguru()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 20:06:03 --> Unknown column 'data_absensi_guru.kondisi' in 'where clause'
+CRITICAL - 2025-12-08 20:06:03 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1087): App\Models\Absen\M_deleteabsenguru->getDeletedAbsensi()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->absenguru()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 20:06:27 --> Unknown column 'data_absensi_guru.kondisi' in 'where clause'
+CRITICAL - 2025-12-08 20:06:27 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1087): App\Models\Absen\M_deleteabsenguru->getDeletedAbsensi()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->absenguru()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 20:06:57 --> Unknown column 'data_absensi_siswa.kondisi' in 'where clause'
+CRITICAL - 2025-12-08 20:06:57 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(957): App\Models\Absen\M_absen->absensiswa2()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->absensiswa()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 20:07:27 --> Table 'sekolah.guru' doesn't exist
+CRITICAL - 2025-12-08 20:07:27 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1213): App\Models\Absen\M_absen->absenguru()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 20:07:59 --> Table 'sekolah.siswa' doesn't exist
+CRITICAL - 2025-12-08 20:07:59 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1215): App\Models\Absen\M_absen->absensiswa()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 20:08:36 --> Table 'sekolah.jadwal' doesn't exist
+CRITICAL - 2025-12-08 20:08:36 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1217): App\Models\Absen\M_absen->join3()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 20:09:05 --> Unknown column 'siswa.id_siswa' in 'on clause'
+CRITICAL - 2025-12-08 20:09:05 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1215): App\Models\Absen\M_absen->absensiswa()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 20:09:43 --> Unknown column 'siswa.id_siswa' in 'on clause'
+CRITICAL - 2025-12-08 20:09:43 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1215): App\Models\Absen\M_absen->absensiswa()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+CRITICAL - 2025-12-08 20:35:26 --> Attempt to read property "tanggal" on array
+#0 I:\My Drive\sekolah\app\Views\absen\laporan.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read...', 'I:\\My Drive\\sek...', 31)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/laporan', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1239): view('absen/laporan', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 20:37:11 --> Attempt to read property "tanggal" on array
+#0 I:\My Drive\sekolah\app\Views\absen\laporan.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read...', 'I:\\My Drive\\sek...', 31)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/laporan', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1239): view('absen/laporan', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 20:40:11 --> Attempt to read property "tanggal" on array
+#0 I:\My Drive\sekolah\app\Views\absen\laporan.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read...', 'I:\\My Drive\\sek...', 31)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/laporan', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1239): view('absen/laporan', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 20:40:31 --> Undefined array key "tanggal"
+#0 I:\My Drive\sekolah\app\Views\absen\laporan.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'I:\\My Drive\\sek...', 31)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/laporan', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1239): view('absen/laporan', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 20:42:22 --> Undefined array key "tanggal"
+#0 I:\My Drive\sekolah\app\Views\absen\laporan.php(35): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'I:\\My Drive\\sek...', 35)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/laporan', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1241): view('absen/laporan', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 20:42:53 --> Undefined property: stdClass::$id_absensiswa
+#0 I:\My Drive\sekolah\app\Views\absen\laporan.php(50): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 50)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/laporan', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1241): view('absen/laporan', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 20:43:29 --> Cannot use object of type stdClass as array
+#0 I:\My Drive\sekolah\system\View\View.php(210): include()
+#1 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/laporan', Array, true)
+#3 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1241): view('absen/laporan', Array)
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#9 {main}
+CRITICAL - 2025-12-08 20:44:10 --> Undefined property: stdClass::$id_absensiswa
+#0 I:\My Drive\sekolah\app\Views\absen\laporan.php(50): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 50)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/laporan', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1241): view('absen/laporan', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 20:48:45 --> Undefined property: stdClass::$id_absensiswa
+#0 I:\My Drive\sekolah\app\Views\absen\laporan.php(50): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 50)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/laporan', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1241): view('absen/laporan', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 20:49:55 --> Attempt to read property "tanggal" on array
+#0 I:\My Drive\sekolah\app\Views\absen\laporan.php(135): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read...', 'I:\\My Drive\\sek...', 135)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('absen/laporan', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Absen\Absen.php(1241): view('absen/laporan', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Absen\Absen->laporan()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Absen\Absen))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+ERROR - 2025-12-08 21:53:23 --> Table 'sekolah.setting' doesn't exist
+CRITICAL - 2025-12-08 21:53:23 --> Call to a member function getRow() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Olimpiade\Dashboard.php(31): App\Models\Olimpiade\M_belajar->settings()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Olimpiade\Dashboard->index()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Olimpiade\Dashboard))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+CRITICAL - 2025-12-08 22:31:01 --> Class "App\Controllers\BaseController" not found
+#0 I:\My Drive\sekolah\system\Router\Router.php(518): include_once()
+#1 I:\My Drive\sekolah\system\Router\Router.php(175): CodeIgniter\Router\Router->autoRoute('alumni/login')
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(726): CodeIgniter\Router\Router->handle('alumni/login')
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#7 {main}
+CRITICAL - 2025-12-08 22:31:23 --> Class "App\Controllers\BaseController" not found
+#0 I:\My Drive\sekolah\system\Router\Router.php(518): include_once()
+#1 I:\My Drive\sekolah\system\Router\Router.php(175): CodeIgniter\Router\Router->autoRoute('alumni/login')
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(726): CodeIgniter\Router\Router->handle('alumni/login')
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#7 {main}
+CRITICAL - 2025-12-08 22:31:29 --> Class "App\Controllers\BaseController" not found
+#0 I:\My Drive\sekolah\system\Router\Router.php(518): include_once()
+#1 I:\My Drive\sekolah\system\Router\Router.php(175): CodeIgniter\Router\Router->autoRoute('alumni/login')
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(726): CodeIgniter\Router\Router->handle('alumni/login')
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#7 {main}
+CRITICAL - 2025-12-08 22:32:59 --> Class "App\Models\M_user" not found
+#0 I:\My Drive\sekolah\system\CodeIgniter.php(809): App\Controllers\Alumni\Login->__construct()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#5 {main}
+CRITICAL - 2025-12-08 22:33:24 --> Invalid file: login.php
+#0 I:\My Drive\sekolah\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('login.php')
+#1 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('login', Array, true)
+#2 I:\My Drive\sekolah\app\Controllers\Alumni\Login.php(37): view('login', Array)
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Login->index()
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Login))
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#8 {main}
+CRITICAL - 2025-12-08 22:33:40 --> Undefined property: CodeIgniter\View\View::$session
+#0 I:\My Drive\sekolah\app\Views\alumni\login.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 56)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('alumni/login', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Alumni\Login.php(37): view('alumni/login', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Login->index()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Login))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 22:34:22 --> Undefined property: CodeIgniter\View\View::$session
+#0 I:\My Drive\sekolah\app\Views\alumni\login.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 56)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('alumni/login', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Alumni\Login.php(37): view('alumni/login', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Login->index()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Login))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 22:35:55 --> Undefined property: CodeIgniter\View\View::$session
+#0 I:\My Drive\sekolah\app\Views\alumni\login.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\sek...', 61)
+#1 I:\My Drive\sekolah\system\View\View.php(210): include('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\sekolah\system\Common.php(1089): CodeIgniter\View\View->render('alumni/login', Array, true)
+#4 I:\My Drive\sekolah\app\Controllers\Alumni\Login.php(37): view('alumni/login', Array)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Login->index()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Login))
+#7 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-08 22:39:41 --> Call to undefined method App\Models\Alumni\M_log::has_login_activity
+#0 I:\My Drive\sekolah\app\Controllers\Alumni\Login.php(87): CodeIgniter\Model->__call('has_login_activ...', Array)
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Login->aksi_login()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Login))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+CRITICAL - 2025-12-08 22:40:36 --> Call to undefined method App\Models\Alumni\M_log::has_login_activity
+#0 I:\My Drive\sekolah\app\Controllers\Alumni\Login.php(87): CodeIgniter\Model->__call('has_login_activ...', Array)
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Login->aksi_login()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Login))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+CRITICAL - 2025-12-08 22:41:39 --> Call to undefined function App\Controllers\Alumni\log_activity()
+#0 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Login->aksi_login()
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Login))
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#5 {main}
+ERROR - 2025-12-08 22:43:53 --> Table 'sekolah.alumni_level' doesn't exist
+CRITICAL - 2025-12-08 22:43:53 --> Call to a member function getRow() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Alumni\Dashboard.php(38): App\Models\Alumni\MenuModel->getGroup('Superadmin')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Dashboard->index()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Dashboard))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 22:57:48 --> Unknown column 'alumni_privileges.id_level' in 'field list'
+CRITICAL - 2025-12-08 22:57:48 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Alumni\Dashboard.php(39): App\Models\Alumni\MenuModel->getMenusWithAccess('Superadmin')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Dashboard->index()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Dashboard))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 22:59:24 --> Table 'sekolah.alumni_siswa' doesn't exist
+CRITICAL - 2025-12-08 22:59:24 --> Call to a member function getRow() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Alumni\Dashboard.php(48): App\Models\Alumni\M_absen->jwhere1('alumni_user', 'alumni_siswa', 'alumni_user.id_...', Array)
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Dashboard->index()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Dashboard))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 23:02:46 --> Unknown column 'alumni_siswa.id_user' in 'where clause'
+CRITICAL - 2025-12-08 23:02:46 --> Call to a member function getRow() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Alumni\Dashboard.php(48): App\Models\Alumni\M_absen->jwhere1('alumni_user', 'alumni_siswa', 'alumni_user.id_...', Array)
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Dashboard->index()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Dashboard))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 23:04:08 --> Unknown column 'alumni_privileges.id_level' in 'where clause'
+CRITICAL - 2025-12-08 23:04:08 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Alumni\Dashboard.php(53): App\Models\Alumni\MenuModel->getMenusByGroup('Superadmin')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Dashboard->index()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Dashboard))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 23:04:33 --> Unknown column 'alumni_privileges.id_level' in 'field list'
+CRITICAL - 2025-12-08 23:04:33 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Alumni\Dashboard.php(39): App\Models\Alumni\MenuModel->getMenusWithAccess('Superadmin')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Dashboard->index()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Dashboard))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}
+ERROR - 2025-12-08 23:09:57 --> Unknown column 'alumni_privileges.id_level' in 'where clause'
+CRITICAL - 2025-12-08 23:09:57 --> Call to a member function getResult() on bool
+#0 I:\My Drive\sekolah\app\Controllers\Alumni\Dashboard.php(53): App\Models\Alumni\MenuModel->getMenusByGroup('Superadmin')
+#1 I:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Alumni\Dashboard->index()
+#2 I:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alumni\Dashboard))
+#3 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#6 {main}

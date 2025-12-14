@@ -1,0 +1,119 @@
+CRITICAL - 2025-12-12 00:00:23 --> Class 'App\Models\Olimpiade\Model' not found
+#0 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(264): include_once()
+#1 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('G:\\My Drive\\sek...')
+#2 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\Olim...')
+#3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\Olim...')
+#4 G:\My Drive\sekolah\app\Controllers\Olimpiade\User.php(16): spl_autoload_call('App\\Models\\Olim...')
+#5 G:\My Drive\sekolah\system\CodeIgniter.php(809): App\Controllers\Olimpiade\User->__construct()
+#6 G:\My Drive\sekolah\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#7 G:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 G:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 G:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('G:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-12 00:00:35 --> Class 'App\Models\Olimpiade\Model' not found
+#0 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(264): include_once()
+#1 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('G:\\My Drive\\sek...')
+#2 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\Olim...')
+#3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\Olim...')
+#4 G:\My Drive\sekolah\app\Controllers\Olimpiade\User.php(16): spl_autoload_call('App\\Models\\Olim...')
+#5 G:\My Drive\sekolah\system\CodeIgniter.php(809): App\Controllers\Olimpiade\User->__construct()
+#6 G:\My Drive\sekolah\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#7 G:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 G:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 G:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('G:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-12 00:00:50 --> Class 'App\Models\Olimpiade\Model' not found
+#0 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(264): include_once()
+#1 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('G:\\My Drive\\sek...')
+#2 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\Olim...')
+#3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\Olim...')
+#4 G:\My Drive\sekolah\app\Controllers\Olimpiade\User.php(16): spl_autoload_call('App\\Models\\Olim...')
+#5 G:\My Drive\sekolah\system\CodeIgniter.php(809): App\Controllers\Olimpiade\User->__construct()
+#6 G:\My Drive\sekolah\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#7 G:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 G:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 G:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('G:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-12 00:00:57 --> Class 'CodeIgniter\Models' not found
+#0 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(264): include_once()
+#1 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('G:\\My Drive\\sek...')
+#2 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\Olim...')
+#3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\Olim...')
+#4 G:\My Drive\sekolah\app\Controllers\Olimpiade\User.php(16): spl_autoload_call('App\\Models\\Olim...')
+#5 G:\My Drive\sekolah\system\CodeIgniter.php(809): App\Controllers\Olimpiade\User->__construct()
+#6 G:\My Drive\sekolah\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#7 G:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 G:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 G:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('G:\\My Drive\\sek...')
+#10 {main}
+CRITICAL - 2025-12-12 00:01:07 --> Class 'App\Models\Olimpiade\Models' not found
+#0 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(264): include_once()
+#1 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('G:\\My Drive\\sek...')
+#2 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\Olim...')
+#3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\Olim...')
+#4 G:\My Drive\sekolah\app\Controllers\Olimpiade\User.php(16): spl_autoload_call('App\\Models\\Olim...')
+#5 G:\My Drive\sekolah\system\CodeIgniter.php(809): App\Controllers\Olimpiade\User->__construct()
+#6 G:\My Drive\sekolah\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#7 G:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 G:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 G:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('G:\\My Drive\\sek...')
+#10 {main}
+ERROR - 2025-12-12 22:27:28 --> Table 'sekolah.website' doesn't exist
+CRITICAL - 2025-12-12 22:27:28 --> Uncaught Error: Call to a member function getRow() on bool in G:\My Drive\sekolah\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 G:\My Drive\sekolah\system\Debug\Exceptions.php(234): include()
+#1 G:\My Drive\sekolah\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 G:\My Drive\sekolah\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-12-12 22:33:42 --> Class 'App\Models\Olimpiade\Model' not found
+#0 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(264): include_once()
+#1 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('G:\\My Drive\\sek...')
+#2 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\Olim...')
+#3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\Olim...')
+#4 G:\My Drive\sekolah\app\Helpers\log_olim_helper.php(7): spl_autoload_call('App\\Models\\Olim...')
+#5 G:\My Drive\sekolah\app\Controllers\Olimpiade\Login.php(63): log_activity('1', 'Berhasil login!')
+#6 G:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Olimpiade\Login->aksi_login()
+#7 G:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Olimpiade\Login))
+#8 G:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 G:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#10 G:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('G:\\My Drive\\sek...')
+#11 {main}
+CRITICAL - 2025-12-12 22:35:29 --> Class 'App\Models\Olimpiade\Model' not found
+#0 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(264): include_once()
+#1 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('G:\\My Drive\\sek...')
+#2 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\Olim...')
+#3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\Olim...')
+#4 G:\My Drive\sekolah\app\Helpers\log_olim_helper.php(7): spl_autoload_call('App\\Models\\Olim...')
+#5 G:\My Drive\sekolah\app\Controllers\Olimpiade\Login.php(65): log_activity('1', 'Berhasil login!')
+#6 G:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Olimpiade\Login->aksi_login()
+#7 G:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Olimpiade\Login))
+#8 G:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 G:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#10 G:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('G:\\My Drive\\sek...')
+#11 {main}
+CRITICAL - 2025-12-12 22:37:08 --> Class 'App\Models\Olimpiade\Model' not found
+#0 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(264): include_once()
+#1 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('G:\\My Drive\\sek...')
+#2 G:\My Drive\sekolah\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\Olim...')
+#3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\Olim...')
+#4 G:\My Drive\sekolah\app\Controllers\Olimpiade\Guru.php(21): spl_autoload_call('App\\Models\\Olim...')
+#5 G:\My Drive\sekolah\system\CodeIgniter.php(809): App\Controllers\Olimpiade\Guru->__construct()
+#6 G:\My Drive\sekolah\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#7 G:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 G:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 G:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('G:\\My Drive\\sek...')
+#10 {main}
+ERROR - 2025-12-12 23:42:28 --> Duplicate entry 'kalila' for key 'username'
+ERROR - 2025-12-12 23:46:34 --> Table 'sekolah.user' doesn't exist
+CRITICAL - 2025-12-12 23:46:34 --> Call to a member function getRow() on bool
+#0 G:\My Drive\sekolah\app\Controllers\Kas\Login.php(56): App\Models\Kas\M_belajar->getWhere('user', Array)
+#1 G:\My Drive\sekolah\system\CodeIgniter.php(832): App\Controllers\Kas\Login->aksi_login()
+#2 G:\My Drive\sekolah\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kas\Login))
+#3 G:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 G:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 G:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('G:\\My Drive\\sek...')
+#6 {main}

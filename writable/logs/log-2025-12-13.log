@@ -1,0 +1,11 @@
+CRITICAL - 2025-12-13 22:51:39 --> Class "App\Controllers\BaseController" not found
+#0 I:\My Drive\sekolah\system\Autoloader\Autoloader.php(264): include_once()
+#1 I:\My Drive\sekolah\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('I:\\My Drive\\sek...')
+#2 I:\My Drive\sekolah\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#4 I:\My Drive\sekolah\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#5 I:\My Drive\sekolah\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#6 I:\My Drive\sekolah\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 I:\My Drive\sekolah\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 I:\My Drive\sekolah\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\sek...')
+#9 {main}
